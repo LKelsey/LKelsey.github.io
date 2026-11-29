@@ -1,4 +1,4 @@
-# Auto-generated from ADS library on 2026-11-28 14:52 UTC
+# Auto-generated from ADS library on 2026-11-29 14:51 UTC
 # Do not edit manually
 
 first_author:
@@ -46,14 +46,6 @@ joint_first_author:
       doi: https://doi.org/10.1093/mnras/stae1817
 
 coauthor:
-    - title: "On the origin of the environmental dependence of SN Ia magnitudes: a BayeSN view of the ZTF SN Ia DR2"
-      authors: "Ginolin, Madeleine et al."
-      year: 2026
-      journal: "Monthly Notices of the Royal Astronomical Society, 552, stag1785"
-      url: https://ui.adsabs.harvard.edu/abs/2026MNRAS.552g1785G/abstract
-      bibcode: "2026MNRAS.552g1785G"
-      citations: 7
-      doi: https://doi.org/10.1093/mnras/stag1785
     - title: "The Gravitational-wave Optical Transient Observer (GOTO) Fast Analysis and Spectroscopy of Transients (FAST) Surveys"
       authors: "Godson, B. et al."
       year: 2026
@@ -62,14 +54,6 @@ coauthor:
       bibcode: "2026MNRAS.552g1848G"
       citations: 0
       doi: https://doi.org/10.1093/mnras/stag1848
-    - title: "Searching for outbursts from symbiotic binaries in GOTO and ATLAS data"
-      authors: "Ramsay, G. et al."
-      year: 2026
-      journal: "Astronomy and Astrophysics, 715, A158"
-      url: https://ui.adsabs.harvard.edu/abs/2026A&A...715A.158R/abstract
-      bibcode: "2026A&A...715A.158R"
-      citations: 1
-      doi: https://doi.org/10.1051/0004-6361/202659731
     - title: "Light-curve modelling of 2205 ZTF DR2 Type Ia supernovae: implications for SN Ia physics and cosmology"
       authors: "Sarin, Nikhil et al."
       year: 2026
@@ -78,6 +62,22 @@ coauthor:
       bibcode: "2026MNRAS.552g1739S"
       citations: 12
       doi: https://doi.org/10.1093/mnras/stag1739
+    - title: "Searching for outbursts from symbiotic binaries in GOTO and ATLAS data"
+      authors: "Ramsay, G. et al."
+      year: 2026
+      journal: "Astronomy and Astrophysics, 715, A158"
+      url: https://ui.adsabs.harvard.edu/abs/2026A&A...715A.158R/abstract
+      bibcode: "2026A&A...715A.158R"
+      citations: 1
+      doi: https://doi.org/10.1051/0004-6361/202659731
+    - title: "On the origin of the environmental dependence of SN Ia magnitudes: a BayeSN view of the ZTF SN Ia DR2"
+      authors: "Ginolin, Madeleine et al."
+      year: 2026
+      journal: "Monthly Notices of the Royal Astronomical Society, 552, stag1785"
+      url: https://ui.adsabs.harvard.edu/abs/2026MNRAS.552g1785G/abstract
+      bibcode: "2026MNRAS.552g1785G"
+      citations: 7
+      doi: https://doi.org/10.1093/mnras/stag1785
     - title: "2Flow2SN: Dusty Supernova Cosmology with Photometric Redshifts and Contamination using Neural Simulation-Based Inference"
       authors: "Boyd, Benjamin M. et al."
       year: 2026
@@ -118,14 +118,6 @@ coauthor:
       bibcode: "2026MNRAS.550g1193B"
       citations: 2
       doi: https://doi.org/10.1093/mnras/stag1193
-    - title: "Still accelerating: type Ia supernova cosmology is robust to host galaxy age evolution"
-      authors: "Wiseman, Phil et al."
-      year: 2026
-      journal: "Monthly Notices of the Royal Astronomical Society, 549, stag797"
-      url: https://ui.adsabs.harvard.edu/abs/2026MNRAS.549ag797W/abstract
-      bibcode: "2026MNRAS.549ag797W"
-      citations: 19
-      doi: https://doi.org/10.1093/mnras/stag797
     - title: "FlowSN: neural simulation-based inference under realistic selection effects applied to supernova cosmology"
       authors: "Boyd, Benjamin M. et al."
       year: 2026
@@ -134,13 +126,21 @@ coauthor:
       bibcode: "2026MNRAS.550g1046B"
       citations: 9
       doi: https://doi.org/10.1093/mnras/stag1046
+    - title: "Still accelerating: type Ia supernova cosmology is robust to host galaxy age evolution"
+      authors: "Wiseman, Phil et al."
+      year: 2026
+      journal: "Monthly Notices of the Royal Astronomical Society, 549, stag797"
+      url: https://ui.adsabs.harvard.edu/abs/2026MNRAS.549ag797W/abstract
+      bibcode: "2026MNRAS.549ag797W"
+      citations: 19
+      doi: https://doi.org/10.1093/mnras/stag797
     - title: "The Dark Energy Survey supernova program: a reanalysis of cosmology results and evidence for evolving dark energy with an updated Type Ia supernova calibration"
       authors: "Popovic, B. et al."
       year: 2026
       journal: "Monthly Notices of the Royal Astronomical Society, 548, stag632"
       url: https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag632P/abstract
       bibcode: "2026MNRAS.548ag632P"
-      citations: 273
+      citations: 279
       doi: https://doi.org/10.1093/mnras/stag632
     - title: "SN 2024cld: unveiling the complex mass-loss histories of evolved supergiant progenitors to core collapse supernovae"
       authors: "Killestein, T. L. et al."
@@ -164,7 +164,7 @@ coauthor:
       journal: "RAS Techniques and Instruments, 5, rzag042"
       url: https://ui.adsabs.harvard.edu/abs/2026RASTI...5ag042L/abstract
       bibcode: "2026RASTI...5ag042L"
-      citations: 10
+      citations: 11
       doi: https://doi.org/10.1093/rasti/rzag042
     - title: "SN 2024bfu, SN 2025qe, and the early light curves of type Iax supernovae"
       authors: "Magee, M. R. et al."
@@ -180,7 +180,7 @@ coauthor:
       journal: "The Astrophysical Journal, 992, 158"
       url: https://ui.adsabs.harvard.edu/abs/2025ApJ...992..158F/abstract
       bibcode: "2025ApJ...992..158F"
-      citations: 44
+      citations: 45
       doi: https://doi.org/10.3847/1538-4357/adff4e
     - title: "GOTO065054+593624: An 8.5 mag amplitude dwarf nova identified in real time via Kilonova Seekers"
       authors: "Killestein, T. L. et al."
@@ -212,8 +212,24 @@ coauthor:
       journal: "Monthly Notices of the Royal Astronomical Society, 536, 3588"
       url: https://ui.adsabs.harvard.edu/abs/2025MNRAS.536.3588W/abstract
       bibcode: "2025MNRAS.536.3588W"
-      citations: 15
+      citations: 17
       doi: https://doi.org/10.1093/mnras/stae2784
+    - title: "The Dark Energy Survey Supernova Program: Cosmological Analysis and Systematic Uncertainties"
+      authors: "Vincenzi, M. et al."
+      year: 2024
+      journal: "The Astrophysical Journal, 975, 86"
+      url: https://ui.adsabs.harvard.edu/abs/2024ApJ...975...86V/abstract
+      bibcode: "2024ApJ...975...86V"
+      citations: 187
+      doi: https://doi.org/10.3847/1538-4357/ad5e6c
+    - title: "The Dark Energy Survey Supernova Program: Light Curves and 5 Yr Data Release"
+      authors: "Sánchez, B. O. et al."
+      year: 2024
+      journal: "The Astrophysical Journal, 975, 5"
+      url: https://ui.adsabs.harvard.edu/abs/2024ApJ...975....5S/abstract
+      bibcode: "2024ApJ...975....5S"
+      citations: 104
+      doi: https://doi.org/10.3847/1538-4357/ad739a
     - title: "Modelling the impact of host galaxy dust on type Ia supernova distance measurements"
       authors: "Popovic, B. et al."
       year: 2024
@@ -222,29 +238,13 @@ coauthor:
       bibcode: "2024MNRAS.534.2263P"
       citations: 22
       doi: https://doi.org/10.1093/mnras/stae2164
-    - title: "The Dark Energy Survey Supernova Program: Light Curves and 5 Yr Data Release"
-      authors: "Sánchez, B. O. et al."
-      year: 2024
-      journal: "The Astrophysical Journal, 975, 5"
-      url: https://ui.adsabs.harvard.edu/abs/2024ApJ...975....5S/abstract
-      bibcode: "2024ApJ...975....5S"
-      citations: 102
-      doi: https://doi.org/10.3847/1538-4357/ad739a
-    - title: "The Dark Energy Survey Supernova Program: Cosmological Analysis and Systematic Uncertainties"
-      authors: "Vincenzi, M. et al."
-      year: 2024
-      journal: "The Astrophysical Journal, 975, 86"
-      url: https://ui.adsabs.harvard.edu/abs/2024ApJ...975...86V/abstract
-      bibcode: "2024ApJ...975...86V"
-      citations: 185
-      doi: https://doi.org/10.3847/1538-4357/ad5e6c
     - title: "The Dark Energy Survey: Cosmology Results with ∼1500 New High-redshift Type Ia Supernovae Using the Full 5 yr Data Set"
       authors: "DES Collaboration et al."
       year: 2024
       journal: "The Astrophysical Journal Letters, 973, L14"
       url: https://ui.adsabs.harvard.edu/abs/2024ApJ...973L..14D/abstract
       bibcode: "2024ApJ...973L..14D"
-      citations: 847
+      citations: 852
       doi: https://doi.org/10.3847/2041-8213/ad6f9f
     - title: "The Gravitational-wave Optical Transient Observer (GOTO)"
       authors: "Dyer, Martin J. et al."
@@ -276,7 +276,7 @@ coauthor:
       journal: "Monthly Notices of the Royal Astronomical Society, 529, 2100"
       url: https://ui.adsabs.harvard.edu/abs/2024MNRAS.529.2100P/abstract
       bibcode: "2024MNRAS.529.2100P"
-      citations: 17
+      citations: 18
       doi: https://doi.org/10.1093/mnras/stae420
     - title: "GRB 230911A: The First Discovery of a Fermi GRB Optical Counterpart with the Gravitational-wave Optical Transient Observer (GOTO)"
       authors: "Belkin, S. et al."
@@ -286,14 +286,6 @@ coauthor:
       bibcode: "2024RNAAS...8....6B"
       citations: 6
       doi: https://doi.org/10.3847/2515-5172/ad1876
-    - title: "A sample of dust attenuation laws for Dark Energy Survey supernova host galaxies"
-      authors: "Duarte, J. et al."
-      year: 2023
-      journal: "Astronomy and Astrophysics, 680, A56"
-      url: https://ui.adsabs.harvard.edu/abs/2023A&A...680A..56D/abstract
-      bibcode: "2023A&A...680A..56D"
-      citations: 27
-      doi: https://doi.org/10.1051/0004-6361/202346534
     - title: "Rates and properties of Type Ia supernovae in galaxy clusters within the dark energy survey"
       authors: "Toy, M. et al."
       year: 2023
@@ -302,6 +294,14 @@ coauthor:
       bibcode: "2023MNRAS.526.5292T"
       citations: 20
       doi: https://doi.org/10.1093/mnras/stad2982
+    - title: "A sample of dust attenuation laws for Dark Energy Survey supernova host galaxies"
+      authors: "Duarte, J. et al."
+      year: 2023
+      journal: "Astronomy and Astrophysics, 680, A56"
+      url: https://ui.adsabs.harvard.edu/abs/2023A&A...680A..56D/abstract
+      bibcode: "2023A&A...680A..56D"
+      citations: 27
+      doi: https://doi.org/10.1051/0004-6361/202346534
     - title: "Core-collapse supernovae in the Dark Energy Survey: luminosity functions and host galaxy demographics"
       authors: "Grayling, M. et al."
       year: 2023
