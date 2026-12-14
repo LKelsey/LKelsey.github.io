@@ -105,7 +105,7 @@ To date, I have raised **>£200,000** in fellowships and grants.
     <span class="cv-entry-title">PI: Liverpool Telescope, Semester 2027A, PL27A14</span>
     <span class="cv-entry-date">2027</span>
   </div>
-  <div class="cv-entry-detail">Classifying and following SN Ia siblings in known SN Ia hosts. Awarded 41 hours (9% of the semester's allocated time).</div>
+  <div class="cv-entry-detail">Classifying and following SN Ia siblings in known SN Ia hosts. Awarded 41 hours.</div>
 </div>
 
 <div class="cv-entry">
