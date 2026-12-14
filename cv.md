@@ -102,6 +102,14 @@ To date, I have raised **>£200,000** in fellowships and grants.
 
 <div class="cv-entry">
   <div class="cv-entry-header">
+    <span class="cv-entry-title">PI: Liverpool Telescope, Semester 2027A, Rank B</span>
+    <span class="cv-entry-date">2027</span>
+  </div>
+  <div class="cv-entry-detail">Classifying and following SN Ia siblings in known SN Ia hosts. Awarded 41 hours.</div>
+</div>
+
+<div class="cv-entry">
+  <div class="cv-entry-header">
     <span class="cv-entry-title">PI: Liverpool Telescope, Reactive Time, PQ26B01</span>
     <span class="cv-entry-date">2026</span>
   </div>
