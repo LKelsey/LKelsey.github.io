@@ -1,4 +1,4 @@
-# Auto-generated from ADS library on 2026-12-13 20:43 UTC
+# Auto-generated from ADS library on 2026-12-15 00:06 UTC
 # Do not edit manually
 
 first_author:
@@ -54,14 +54,6 @@ coauthor:
       bibcode: "2026arXiv261141605S"
       citations: 0
       doi: https://doi.org/10.48550/arXiv.2611.41605
-    - title: "Searching for outbursts from symbiotic binaries in GOTO and ATLAS data"
-      authors: "Ramsay, G. et al."
-      year: 2026
-      journal: "Astronomy and Astrophysics, 715, A158"
-      url: https://ui.adsabs.harvard.edu/abs/2026A&A...715A.158R/abstract
-      bibcode: "2026A&A...715A.158R"
-      citations: 1
-      doi: https://doi.org/10.1051/0004-6361/202659731
     - title: "Light-curve modelling of 2205 ZTF DR2 Type Ia supernovae: implications for SN Ia physics and cosmology"
       authors: "Sarin, Nikhil et al."
       year: 2026
@@ -78,6 +70,14 @@ coauthor:
       bibcode: "2026MNRAS.552g1848G"
       citations: 0
       doi: https://doi.org/10.1093/mnras/stag1848
+    - title: "Searching for outbursts from symbiotic binaries in GOTO and ATLAS data"
+      authors: "Ramsay, G. et al."
+      year: 2026
+      journal: "Astronomy and Astrophysics, 715, A158"
+      url: https://ui.adsabs.harvard.edu/abs/2026A&A...715A.158R/abstract
+      bibcode: "2026A&A...715A.158R"
+      citations: 1
+      doi: https://doi.org/10.1051/0004-6361/202659731
     - title: "On the origin of the environmental dependence of SN Ia magnitudes: a BayeSN view of the ZTF SN Ia DR2"
       authors: "Ginolin, Madeleine et al."
       year: 2026
