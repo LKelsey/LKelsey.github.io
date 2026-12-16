@@ -1,4 +1,4 @@
-# Auto-generated from ADS library on 2026-12-15 00:06 UTC
+# Auto-generated from ADS library on 2026-12-16 01:47 UTC
 # Do not edit manually
 
 first_author:
@@ -46,6 +46,14 @@ joint_first_author:
       doi: https://doi.org/10.1093/mnras/stae1817
 
 coauthor:
+    - title: "The Gravitational-wave Optical Transient Observer (GOTO) Fast Analysis and Spectroscopy of Transients (FAST) Surveys"
+      authors: "Godson, B. et al."
+      year: 2026
+      journal: "Monthly Notices of the Royal Astronomical Society, 552, stag1848"
+      url: https://ui.adsabs.harvard.edu/abs/2026MNRAS.552g1848G/abstract
+      bibcode: "2026MNRAS.552g1848G"
+      citations: 0
+      doi: https://doi.org/10.1093/mnras/stag1848
     - title: "A physical population model for Type Ia supernovae: implications for standardisation"
       authors: "Sarin, Nikhil et al."
       year: 2026
@@ -62,14 +70,6 @@ coauthor:
       bibcode: "2026MNRAS.552g1739S"
       citations: 14
       doi: https://doi.org/10.1093/mnras/stag1739
-    - title: "The Gravitational-wave Optical Transient Observer (GOTO) Fast Analysis and Spectroscopy of Transients (FAST) Surveys"
-      authors: "Godson, B. et al."
-      year: 2026
-      journal: "Monthly Notices of the Royal Astronomical Society, 552, stag1848"
-      url: https://ui.adsabs.harvard.edu/abs/2026MNRAS.552g1848G/abstract
-      bibcode: "2026MNRAS.552g1848G"
-      citations: 0
-      doi: https://doi.org/10.1093/mnras/stag1848
     - title: "Searching for outbursts from symbiotic binaries in GOTO and ATLAS data"
       authors: "Ramsay, G. et al."
       year: 2026
@@ -110,14 +110,6 @@ coauthor:
       bibcode: "2026arXiv260918443D"
       citations: 0
       doi: https://doi.org/10.48550/arXiv.2609.18443
-    - title: "GOTO identification and broad-band modelling of the counterpart to the SVOM GRB 250818B"
-      authors: "Belkin, S. et al."
-      year: 2026
-      journal: "Monthly Notices of the Royal Astronomical Society, 550, stag1193"
-      url: https://ui.adsabs.harvard.edu/abs/2026MNRAS.550g1193B/abstract
-      bibcode: "2026MNRAS.550g1193B"
-      citations: 2
-      doi: https://doi.org/10.1093/mnras/stag1193
     - title: "A forced photometry service for the Gravitational-wave Optical Transient Observer (GOTO)"
       authors: "Jarvis, Dan et al."
       year: 2026
@@ -126,6 +118,14 @@ coauthor:
       bibcode: "2026SPIE14151E..2QJ"
       citations: 0
       doi: https://doi.org/10.1117/12.3102284
+    - title: "GOTO identification and broad-band modelling of the counterpart to the SVOM GRB 250818B"
+      authors: "Belkin, S. et al."
+      year: 2026
+      journal: "Monthly Notices of the Royal Astronomical Society, 550, stag1193"
+      url: https://ui.adsabs.harvard.edu/abs/2026MNRAS.550g1193B/abstract
+      bibcode: "2026MNRAS.550g1193B"
+      citations: 2
+      doi: https://doi.org/10.1093/mnras/stag1193
     - title: "FlowSN: neural simulation-based inference under realistic selection effects applied to supernova cosmology"
       authors: "Boyd, Benjamin M. et al."
       year: 2026
@@ -222,6 +222,14 @@ coauthor:
       bibcode: "2025MNRAS.536.3588W"
       citations: 17
       doi: https://doi.org/10.1093/mnras/stae2784
+    - title: "The Dark Energy Survey Supernova Program: Cosmological Analysis and Systematic Uncertainties"
+      authors: "Vincenzi, M. et al."
+      year: 2024
+      journal: "The Astrophysical Journal, 975, 86"
+      url: https://ui.adsabs.harvard.edu/abs/2024ApJ...975...86V/abstract
+      bibcode: "2024ApJ...975...86V"
+      citations: 192
+      doi: https://doi.org/10.3847/1538-4357/ad5e6c
     - title: "Modelling the impact of host galaxy dust on type Ia supernova distance measurements"
       authors: "Popovic, B. et al."
       year: 2024
@@ -238,14 +246,6 @@ coauthor:
       bibcode: "2024ApJ...975....5S"
       citations: 104
       doi: https://doi.org/10.3847/1538-4357/ad739a
-    - title: "The Dark Energy Survey Supernova Program: Cosmological Analysis and Systematic Uncertainties"
-      authors: "Vincenzi, M. et al."
-      year: 2024
-      journal: "The Astrophysical Journal, 975, 86"
-      url: https://ui.adsabs.harvard.edu/abs/2024ApJ...975...86V/abstract
-      bibcode: "2024ApJ...975...86V"
-      citations: 192
-      doi: https://doi.org/10.3847/1538-4357/ad5e6c
     - title: "The Dark Energy Survey: Cosmology Results with ∼1500 New High-redshift Type Ia Supernovae Using the Full 5 yr Data Set"
       authors: "DES Collaboration et al."
       year: 2024
@@ -318,14 +318,6 @@ coauthor:
       bibcode: "2023MNRAS.520..684G"
       citations: 14
       doi: https://doi.org/10.1093/mnras/stad056
-    - title: "The Dark Energy Survey Supernova Program results: type Ia supernova brightness correlates with host galaxy dust"
-      authors: "Meldorf, C. et al."
-      year: 2023
-      journal: "Monthly Notices of the Royal Astronomical Society, 518, 1985"
-      url: https://ui.adsabs.harvard.edu/abs/2023MNRAS.518.1985M/abstract
-      bibcode: "2023MNRAS.518.1985M"
-      citations: 53
-      doi: https://doi.org/10.1093/mnras/stac3056
     - title: "The Dark Energy Survey supernova program: cosmological biases from supernova photometric classification"
       authors: "Vincenzi, M. et al."
       year: 2023
@@ -334,6 +326,14 @@ coauthor:
       bibcode: "2023MNRAS.518.1106V"
       citations: 39
       doi: https://doi.org/10.1093/mnras/stac1404
+    - title: "The Dark Energy Survey Supernova Program results: type Ia supernova brightness correlates with host galaxy dust"
+      authors: "Meldorf, C. et al."
+      year: 2023
+      journal: "Monthly Notices of the Royal Astronomical Society, 518, 1985"
+      url: https://ui.adsabs.harvard.edu/abs/2023MNRAS.518.1985M/abstract
+      bibcode: "2023MNRAS.518.1985M"
+      citations: 53
+      doi: https://doi.org/10.1093/mnras/stac3056
     - title: "Using host galaxy spectroscopy to explore systematics in the standardization of Type Ia supernovae"
       authors: "Dixon, M. et al."
       year: 2022
@@ -342,14 +342,6 @@ coauthor:
       bibcode: "2022MNRAS.517.4291D"
       citations: 15
       doi: https://doi.org/10.1093/mnras/stac2994
-    - title: "The Pantheon+ Analysis: Cosmological Constraints"
-      authors: "Brout, Dillon et al."
-      year: 2022
-      journal: "The Astrophysical Journal, 938, 110"
-      url: https://ui.adsabs.harvard.edu/abs/2022ApJ...938..110B/abstract
-      bibcode: "2022ApJ...938..110B"
-      citations: 1854
-      doi: https://doi.org/10.3847/1538-4357/ac8e04
     - title: "Measuring Cosmological Parameters with Type Ia Supernovae in redMaGiC Galaxies"
       authors: "Chen, R. et al."
       year: 2022
@@ -358,6 +350,14 @@ coauthor:
       bibcode: "2022ApJ...938...62C"
       citations: 37
       doi: https://doi.org/10.3847/1538-4357/ac8b82
+    - title: "The Pantheon+ Analysis: Cosmological Constraints"
+      authors: "Brout, Dillon et al."
+      year: 2022
+      journal: "The Astrophysical Journal, 938, 110"
+      url: https://ui.adsabs.harvard.edu/abs/2022ApJ...938..110B/abstract
+      bibcode: "2022ApJ...938..110B"
+      citations: 1854
+      doi: https://doi.org/10.3847/1538-4357/ac8e04
     - title: "A galaxy-driven model of type Ia supernova luminosity variations"
       authors: "Wiseman, P. et al."
       year: 2022
