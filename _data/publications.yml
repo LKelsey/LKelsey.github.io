@@ -1,4 +1,4 @@
-# Auto-generated from ADS library on 2026-12-30 13:29 UTC
+# Auto-generated from ADS library on 2026-12-31 13:44 UTC
 # Do not edit manually
 
 first_author:
@@ -46,38 +46,6 @@ joint_first_author:
       doi: https://doi.org/10.1093/mnras/stae1817
 
 coauthor:
-    - title: "Searching for outbursts from symbiotic binaries in GOTO and ATLAS data"
-      authors: "Ramsay, G. et al."
-      year: 2026
-      journal: "Astronomy and Astrophysics, 715, A158"
-      url: https://ui.adsabs.harvard.edu/abs/2026A&A...715A.158R/abstract
-      bibcode: "2026A&A...715A.158R"
-      citations: 1
-      doi: https://doi.org/10.1051/0004-6361/202659731
-    - title: "The Gravitational-wave Optical Transient Observer (GOTO) Fast Analysis and Spectroscopy of Transients (FAST) Surveys"
-      authors: "Godson, B. et al."
-      year: 2026
-      journal: "Monthly Notices of the Royal Astronomical Society, 552, stag1848"
-      url: https://ui.adsabs.harvard.edu/abs/2026MNRAS.552g1848G/abstract
-      bibcode: "2026MNRAS.552g1848G"
-      citations: 0
-      doi: https://doi.org/10.1093/mnras/stag1848
-    - title: "On the origin of the environmental dependence of SN Ia magnitudes: a BayeSN view of the ZTF SN Ia DR2"
-      authors: "Ginolin, Madeleine et al."
-      year: 2026
-      journal: "Monthly Notices of the Royal Astronomical Society, 552, stag1785"
-      url: https://ui.adsabs.harvard.edu/abs/2026MNRAS.552g1785G/abstract
-      bibcode: "2026MNRAS.552g1785G"
-      citations: 7
-      doi: https://doi.org/10.1093/mnras/stag1785
-    - title: "Light-curve modelling of 2205 ZTF DR2 Type Ia supernovae: implications for SN Ia physics and cosmology"
-      authors: "Sarin, Nikhil et al."
-      year: 2026
-      journal: "Monthly Notices of the Royal Astronomical Society, 552, stag1739"
-      url: https://ui.adsabs.harvard.edu/abs/2026MNRAS.552g1739S/abstract
-      bibcode: "2026MNRAS.552g1739S"
-      citations: 14
-      doi: https://doi.org/10.1093/mnras/stag1739
     - title: "A physical population model for Type Ia supernovae: implications for standardisation"
       authors: "Sarin, Nikhil et al."
       year: 2026
@@ -86,6 +54,38 @@ coauthor:
       bibcode: "2026arXiv261141605S"
       citations: 0
       doi: https://doi.org/10.48550/arXiv.2611.41605
+    - title: "The Gravitational-wave Optical Transient Observer (GOTO) Fast Analysis and Spectroscopy of Transients (FAST) Surveys"
+      authors: "Godson, B. et al."
+      year: 2026
+      journal: "Monthly Notices of the Royal Astronomical Society, 552, stag1848"
+      url: https://ui.adsabs.harvard.edu/abs/2026MNRAS.552g1848G/abstract
+      bibcode: "2026MNRAS.552g1848G"
+      citations: 0
+      doi: https://doi.org/10.1093/mnras/stag1848
+    - title: "Light-curve modelling of 2205 ZTF DR2 Type Ia supernovae: implications for SN Ia physics and cosmology"
+      authors: "Sarin, Nikhil et al."
+      year: 2026
+      journal: "Monthly Notices of the Royal Astronomical Society, 552, stag1739"
+      url: https://ui.adsabs.harvard.edu/abs/2026MNRAS.552g1739S/abstract
+      bibcode: "2026MNRAS.552g1739S"
+      citations: 14
+      doi: https://doi.org/10.1093/mnras/stag1739
+    - title: "Searching for outbursts from symbiotic binaries in GOTO and ATLAS data"
+      authors: "Ramsay, G. et al."
+      year: 2026
+      journal: "Astronomy and Astrophysics, 715, A158"
+      url: https://ui.adsabs.harvard.edu/abs/2026A&A...715A.158R/abstract
+      bibcode: "2026A&A...715A.158R"
+      citations: 1
+      doi: https://doi.org/10.1051/0004-6361/202659731
+    - title: "On the origin of the environmental dependence of SN Ia magnitudes: a BayeSN view of the ZTF SN Ia DR2"
+      authors: "Ginolin, Madeleine et al."
+      year: 2026
+      journal: "Monthly Notices of the Royal Astronomical Society, 552, stag1785"
+      url: https://ui.adsabs.harvard.edu/abs/2026MNRAS.552g1785G/abstract
+      bibcode: "2026MNRAS.552g1785G"
+      citations: 7
+      doi: https://doi.org/10.1093/mnras/stag1785
     - title: "2Flow2SN: Dusty Supernova Cosmology with Photometric Redshifts and Contamination using Neural Simulation-Based Inference"
       authors: "Boyd, Benjamin M. et al."
       year: 2026
@@ -110,14 +110,6 @@ coauthor:
       bibcode: "2026arXiv260918443D"
       citations: 0
       doi: https://doi.org/10.48550/arXiv.2609.18443
-    - title: "A forced photometry service for the Gravitational-wave Optical Transient Observer (GOTO)"
-      authors: "Jarvis, Dan et al."
-      year: 2026
-      journal: "Observatory Operations: Strategies, Processes, and Systems XI, 14151, 141512Q"
-      url: https://ui.adsabs.harvard.edu/abs/2026SPIE14151E..2QJ/abstract
-      bibcode: "2026SPIE14151E..2QJ"
-      citations: 0
-      doi: https://doi.org/10.1117/12.3102284
     - title: "GOTO identification and broad-band modelling of the counterpart to the SVOM GRB 250818B"
       authors: "Belkin, S. et al."
       year: 2026
@@ -126,6 +118,14 @@ coauthor:
       bibcode: "2026MNRAS.550g1193B"
       citations: 2
       doi: https://doi.org/10.1093/mnras/stag1193
+    - title: "A forced photometry service for the Gravitational-wave Optical Transient Observer (GOTO)"
+      authors: "Jarvis, Dan et al."
+      year: 2026
+      journal: "Observatory Operations: Strategies, Processes, and Systems XI, 14151, 141512Q"
+      url: https://ui.adsabs.harvard.edu/abs/2026SPIE14151E..2QJ/abstract
+      bibcode: "2026SPIE14151E..2QJ"
+      citations: 0
+      doi: https://doi.org/10.1117/12.3102284
     - title: "FlowSN: neural simulation-based inference under realistic selection effects applied to supernova cosmology"
       authors: "Boyd, Benjamin M. et al."
       year: 2026
@@ -148,7 +148,7 @@ coauthor:
       journal: "Monthly Notices of the Royal Astronomical Society, 548, stag632"
       url: https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag632P/abstract
       bibcode: "2026MNRAS.548ag632P"
-      citations: 289
+      citations: 288
       doi: https://doi.org/10.1093/mnras/stag632
     - title: "SN 2024cld: unveiling the complex mass-loss histories of evolved supergiant progenitors to core collapse supernovae"
       authors: "Killestein, T. L. et al."
@@ -222,14 +222,6 @@ coauthor:
       bibcode: "2025MNRAS.536.3588W"
       citations: 17
       doi: https://doi.org/10.1093/mnras/stae2784
-    - title: "Modelling the impact of host galaxy dust on type Ia supernova distance measurements"
-      authors: "Popovic, B. et al."
-      year: 2024
-      journal: "Monthly Notices of the Royal Astronomical Society, 534, 2263"
-      url: https://ui.adsabs.harvard.edu/abs/2024MNRAS.534.2263P/abstract
-      bibcode: "2024MNRAS.534.2263P"
-      citations: 22
-      doi: https://doi.org/10.1093/mnras/stae2164
     - title: "The Dark Energy Survey Supernova Program: Light Curves and 5 Yr Data Release"
       authors: "Sánchez, B. O. et al."
       year: 2024
@@ -244,8 +236,16 @@ coauthor:
       journal: "The Astrophysical Journal, 975, 86"
       url: https://ui.adsabs.harvard.edu/abs/2024ApJ...975...86V/abstract
       bibcode: "2024ApJ...975...86V"
-      citations: 192
+      citations: 191
       doi: https://doi.org/10.3847/1538-4357/ad5e6c
+    - title: "Modelling the impact of host galaxy dust on type Ia supernova distance measurements"
+      authors: "Popovic, B. et al."
+      year: 2024
+      journal: "Monthly Notices of the Royal Astronomical Society, 534, 2263"
+      url: https://ui.adsabs.harvard.edu/abs/2024MNRAS.534.2263P/abstract
+      bibcode: "2024MNRAS.534.2263P"
+      citations: 22
+      doi: https://doi.org/10.1093/mnras/stae2164
     - title: "The Dark Energy Survey: Cosmology Results with ∼1500 New High-redshift Type Ia Supernovae Using the Full 5 yr Data Set"
       authors: "DES Collaboration et al."
       year: 2024
@@ -356,7 +356,7 @@ coauthor:
       journal: "The Astrophysical Journal, 938, 110"
       url: https://ui.adsabs.harvard.edu/abs/2022ApJ...938..110B/abstract
       bibcode: "2022ApJ...938..110B"
-      citations: 1852
+      citations: 1849
       doi: https://doi.org/10.3847/1538-4357/ac8e04
     - title: "A galaxy-driven model of type Ia supernova luminosity variations"
       authors: "Wiseman, P. et al."
